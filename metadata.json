@@ -1,0 +1,5 @@
+{
+  "name": "Validador de Asistencia Orbe",
+  "description": "Una aplicación para validar, analizar y generar reportes de asistencia a partir de archivos de checador biométrico. Calcula retardos, faltas y más, con una interfaz moderna y amigable.",
+  "requestFramePermissions": []
+}
